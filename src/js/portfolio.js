@@ -45,6 +45,11 @@ window.addEventListener("load", () => {
       },
       0.5,
     )
+    .to(".portfolio-list", {
+      opacity: 0,
+      duration: 2,
+      ease: "expo.out",
+    })
     .to("#sample-1-container .sample-arrow-cover", {
       x: 800,
       duration: 6,

@@ -2,6 +2,9 @@
   position: relative;
   color: #fff;
 }
+#portfolio #page-text {
+  margin-bottom: 1rem;
+}
 #portfolio #cover {
   height: 95vh;
   display: flex;
@@ -40,7 +43,7 @@
 }
 #portfolio .sample-text {
   display: flex;
-  margin-bottom: 220px;
+  margin-bottom: 300px;
   padding-left: 1rem;
   flex-direction: column;
   justify-content: flex-end;
@@ -48,22 +51,22 @@
 }
 @media screen and (max-width: 1500px) {
   #portfolio .sample-text {
-    margin-bottom: 200px;
+    margin-bottom: 250px;
   }
 }
 @media screen and (max-width: 1305px) {
   #portfolio .sample-text {
-    margin-bottom: 180px;
+    margin-bottom: 230px;
   }
 }
 @media screen and (max-width: 1165px) {
   #portfolio .sample-text {
-    margin-bottom: 160px;
+    margin-bottom: 210px;
   }
 }
 @media screen and (max-width: 1030px) {
   #portfolio .sample-text {
-    margin-bottom: 140px;
+    margin-bottom: 200px;
   }
 }
 @media screen and (max-width: 989px) {
@@ -186,8 +189,15 @@
   background-color: #151f28;
   height: 100vh;
 }
+#portfolio #form-container #form {
+  position: relative;
+  background-color: #0d151c;
+  padding: 4rem 0;
+  min-height: 100vh;
+  z-index: 9999;
+}
 #portfolio h1 {
-  font-size: clamp(5rem, 14vw, 14rem) !important;
+  font-size: clamp(5rem, 12vw, 12rem) !important;
   line-height: 0.85 !important;
   letter-spacing: -0.025em !important;
   font-weight: 700 !important;

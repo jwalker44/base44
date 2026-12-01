@@ -11,11 +11,14 @@ ul.is-style-boxes {
     background-color: rgba(178, 200, 168, 0.05);
     border-radius: 5px;
     border: solid 1px rgba(178, 200, 168, 0.15);
-    color: var(--wp--preset--color--bright-teal);
-    font-weight: 800;
+    color: #f3e6c3;
+    //color: var(--wp--preset--color--bright-teal);
+    font-weight: 400;
+    font-size: 0.9rem;
     &::before {
       content: "\2713";
-      color: var(--wp--preset--color--bright-teal);
+      //color: var(--wp--preset--color--bright-teal);
+      color: #f3e6c3;
       font-weight: bold;
       margin-right: 10px;
     }

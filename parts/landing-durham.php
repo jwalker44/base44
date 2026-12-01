@@ -14,11 +14,20 @@
                 </div>
                 <div class="col-12 col-md-6 col-lg-8">
                     <h4><span style="font-size: 3rem;">Let's grow together</span></h4>
-                    <p>Based in Durham, NC, I provide WordPress development, graphic design, and reliable website management to small businesses throughout the Raleigh-Durham-Chapel Hill area.</p>
+                    <p>Based in Durham, NC, I provide professional WordPress development, website design, graphic design, and website maintenance for small businesses throughout Durham, Raleigh, Chapel Hill, the greater Triangle area, and beyond.</p>
 
-                    <p>With hands-on experience in full-stack WordPress development and graphic design, I help local businesses keep their websites secure, up to date, and running smoothly—with personalized service and technical expertise when they need it.</p>
+                    <p>With extensive experience in full-stack WordPress development and graphic design, I help businesses build, improve, and maintain websites that look great, perform reliably, and support their business goals.</p>
+
+                    <p>From custom WordPress websites and integrations to ongoing website management and creative services, you get experienced, dependable support and personalized attention from a local web professional.</p>
 
                     <p>Work with a local web professional who understands your technology, your customers, and your goals.</p>
+
+                    <ul class="portfolio-list is-style-boxes">
+                        <li style="font-size:0.8rem;">Professional website hosting</li>
+                        <li style="font-size:0.8rem;">Website design and coding</li>
+                        <li style="font-size:0.8rem;">Custom website integrations</li>
+                        <li style="font-size:0.8rem;">Graphic design and video editing/animation</li>
+                    </ul>                    
                 </div>
             </div>
         </div>

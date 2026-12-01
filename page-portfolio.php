@@ -12,7 +12,14 @@ get_header();
     <div id="cover">
         <div id="cover-title">
             <div id="page-text" style="text-align:left;">
+                <ul class="portfolio-list is-style-boxes">
+                    <li style="font-size:0.8rem;">Logo and style guide development</li>
+                    <li style="font-size:0.8rem;">Report layout</li>
+                    <li style="font-size:0.8rem;">Poster and flyer design</li>
+                    <li style="font-size:0.8rem;">Video editing and motion graphics</li>
+                </ul>
                 <h1><span class="base44"><span class="h1-sub">base-<span class="yellow">4</span><span class="green">4</span></span></span><br /><span class="graphic">Graphic</span><br />Design</h1>
+                <a href="#form-container" class="button blue-background">Lets Create Something Together</a>
             </div>
         </div>
         <div id="cover-image">
@@ -175,6 +182,16 @@ get_header();
                 <img style="max-width:80%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-4.webp" />
             </div>
         </div>
+    </div>
+
+    <div id="form-container">
+        <div id="form">
+            <h2 class="text-center">Let's Create Something Together</h2>
+            <?php
+                $shortcode = '[wpforms id="87" title="false"]';
+                echo do_shortcode( $shortcode );        
+            ?>
+        </form>
     </div>
 
 </div>
