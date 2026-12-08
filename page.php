@@ -16,7 +16,7 @@ get_header();
 
 <div id="page-background">
     <div id="page-image">
-        <img style="opacity:0.5;" alt="base-44 Web Hosting Solutions"  src="img/base44-web-hosting-footer.webp" />
+        <img style="opacity:0.5;" alt="base-44 Web Hosting Solutions"  src="<?php echo get_stylesheet_directory_uri(); ?>/img/base44-web-hosting-footer.webp" />
     </div>
 </div>
 

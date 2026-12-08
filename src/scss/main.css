@@ -42,8 +42,8 @@ p {
 
 .button,
 .wp-block-button a {
-  padding: 1rem 2rem;
-  border-radius: 30px;
+  padding: 1rem 2rem !important;
+  border-radius: 30px !important;
   text-transform: uppercase;
   background-color: rgba(0, 0, 0, 0.5);
   text-decoration: none;
@@ -61,8 +61,18 @@ p {
 }
 .button.blue-background,
 .wp-block-button a.blue-background {
+  color: #fff !important;
+  background-color: #3f9196 !important;
+}
+.button.color-background,
+.wp-block-button a.color-background {
+  background: linear-gradient(200deg, #3f9196, #886d96);
+  border: solid 2px #fff !important;
   color: #fff;
-  background-color: #3f9196;
+}
+.button.color-background:hover,
+.wp-block-button a.color-background:hover {
+  background: linear-gradient(200deg, #3f9196, #886d96) !important;
 }
 .button:hover,
 .wp-block-button a:hover {
@@ -134,7 +144,7 @@ h1 {
   font-family: "Urbanist", sans-serif;
   font-size: clamp(2rem, 2.5vw, 6rem);
   line-height: 0.9em;
-  letter-spacing: 5px;
+  letter-spacing: 2px;
 }
 h1:focus-visible {
   outline: none;
@@ -477,9 +487,9 @@ h2 {
   -moz-box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.2);
   box-shadow: 0px 2px 5px 0px rgba(0, 0, 0, 0.2);
 }
-@media only screen and (max-width: 988px) {
+@media (max-width: 767px) {
   #call-to-action {
-    display: none;
+    position: relative;
   }
 }
 #call-to-action .support-header {
@@ -505,16 +515,30 @@ h2 {
 #call-to-action .action-links {
   padding: 10px 0;
   margin: 0.5rem 0;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+@media (max-width: 767px) {
+  #call-to-action .action-links {
+    flex-direction: column;
+    gap: 8px;
+  }
 }
 #call-to-action .action-links a {
   color: #fff;
-  background: #151F28;
+  background: #151f28;
   padding: 0.5rem 2rem;
   border: solid 1px #38bbcc;
   border-radius: 8px;
   text-decoration: none;
   transition: all 0.5s ease-out;
   font-weight: 600;
+}
+@media (max-width: 767px) {
+  #call-to-action .action-links a {
+    padding: 0.25rem 2rem;
+  }
 }
 #call-to-action .action-links a:hover {
   color: #f7c4f7;
@@ -572,12 +596,27 @@ h2 {
   justify-content: center;
   margin-top: 1rem;
 }
+@media (max-width: 767px) {
+  #hero #cover .logo-container {
+    margin-top: 3rem;
+  }
+}
 #hero #cover .logo-container .logo-building {
   transform: translateY(-25px);
   opacity: 0;
 }
+@media (max-width: 767px) {
+  #hero #cover .logo-container .logo-building {
+    opacity: 1;
+  }
+}
 #hero #cover .logo-container .logo-base {
   opacity: 0;
+}
+@media (max-width: 767px) {
+  #hero #cover .logo-container .logo-base {
+    opacity: 1;
+  }
 }
 #hero #cover .logo-container .logo-base,
 #hero #cover .logo-container .logo-building {
@@ -606,6 +645,11 @@ h2 {
   text-align: center;
 }
 @media (max-width: 767px) {
+  #hero #cover #cover-title {
+    top: 20px;
+  }
+}
+@media (max-width: 767px) {
   #hero #cover #cover-title .logo-container img {
     width: 70%;
   }
@@ -630,6 +674,11 @@ h2 {
   width: 100%;
   position: relative;
   text-align: center;
+}
+@media (max-width: 767px) {
+  #hero #cover #cover-title #mouse-container {
+    display: none;
+  }
 }
 #hero #cover #cover-title #mouse-container #mouse {
   position: absolute;
@@ -674,6 +723,11 @@ h2 {
   color: #fff;
   position: relative;
   margin-top: 125px;
+}
+@media (max-width: 767px) {
+  #page-hero {
+    margin-top: 40px;
+  }
 }
 #page-hero button {
   color: #fff;

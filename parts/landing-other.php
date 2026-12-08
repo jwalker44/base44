@@ -8,7 +8,7 @@
     <div id="landing-other-contents" class="container">
         <div class="row">
             <div class="col-12 text-center" style="z-index: 999; padding-bottom: 4rem;">
-                <h4 class="other-text"><span style="font-size: 3rem;">More Than Just Website Hosting!</span><br /><span style="font-weight: 200;">We can help with more than keeping your website running. From building a new website to creating marketing materials and strengthening your online presence, we're here when you need us.</span></h4>
+                <h4 class="other-text"><span style="font-size: clamp(2rem, 2.5vw, 6rem);">More Than Just Website Hosting!</span><br /><span style="font-weight: 200;">We can help with more than keeping your website running. From building a new website to creating marketing materials and strengthening your online presence, we're here when you need us.</span></h4>
             </div>
         </div>
         <div id="other-panels" class="container">

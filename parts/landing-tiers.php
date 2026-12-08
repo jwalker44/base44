@@ -8,7 +8,7 @@
     <div id="landing-tiers-contents" class="container">
         <div class="row">
             <div class="col-12 text-center" style="z-index: 999; padding-bottom: 2rem;">
-                <h4 id="base44-hosting" class="focus-text"><span style="font-size: 3rem;">Grow your business—we'll handle your website.</span><br /><span style="font-weight: 200;">From hosting and updates to security and support, we take care of everything so you don't have to.</span></h4>
+                <h4 id="base44-hosting" class="focus-text"><span style="font-size: clamp(2rem, 2.5vw, 6rem);">Grow your business—we'll handle your website.</span><br /><span style="font-weight: 200;">From hosting and updates to security and support, we take care of everything so you don't have to.</span></h4>
                 <p class="wpengine"><em>Hosting powered by WP Engine</em></p>
             </div>
         </div>

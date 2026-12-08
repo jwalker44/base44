@@ -42,12 +42,21 @@
       display: flex;
       justify-content: center;
       margin-top: 1rem;
+      @media (max-width: 767px) {
+        margin-top: 3rem;
+      }
       .logo-building {
         transform: translateY(-25px);
         opacity: 0;
+        @media (max-width: 767px) {
+          opacity: 1;
+        }
       }
       .logo-base {
         opacity: 0;
+        @media (max-width: 767px) {
+          opacity: 1;
+        }
       }
       .logo-base,
       .logo-building {
@@ -81,6 +90,9 @@
       width: 100%;
       top: 200px;
       text-align: center;
+      @media (max-width: 767px) {
+        top: 20px;
+      }
       .logo-container img {
         @media (max-width: 767px) {
           width: 70%;
@@ -107,6 +119,9 @@
         width: 100%;
         position: relative;
         text-align: center;
+        @media (max-width: 767px) {
+          display: none;
+        }
         #mouse {
           position: absolute;
           width: 100%;

@@ -29,8 +29,8 @@ p {
 }
 .button,
 .wp-block-button a {
-  padding: 1rem 2rem;
-  border-radius: 30px;
+  padding: 1rem 2rem !important;
+  border-radius: 30px !important;
   text-transform: uppercase;
   background-color: rgba(0, 0, 0, 0.5);
   text-decoration: none;
@@ -45,8 +45,16 @@ p {
     font-size: 1rem;
   }
   &.blue-background {
+    color: #fff !important;
+    background-color: #3f9196 !important;
+  }
+  &.color-background {
+    background: linear-gradient(200deg, #3f9196, #886d96);
+    border: solid 2px #fff !important;
     color: #fff;
-    background-color: #3f9196;
+    &:hover {
+      background: linear-gradient(200deg, #3f9196, #886d96) !important;
+    }
   }
   &:hover {
     outline: solid 1px #fff;
@@ -139,7 +147,7 @@ h1 {
   font-family: "Urbanist", sans-serif;
   font-size: clamp(2rem, 2.5vw, 6rem);
   line-height: 0.9em;
-  letter-spacing: 5px;
+  letter-spacing: 2px;
   &:focus-visible {
     outline: none;
   }

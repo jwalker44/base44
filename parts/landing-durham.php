@@ -13,8 +13,8 @@
                     </div>
                 </div>
                 <div class="col-12 col-md-6 col-lg-8">
-                    <h4><span style="font-size: 3rem;">Let's grow together</span></h4>
-                    <p>Based in Durham, NC, I provide professional WordPress development, website design, graphic design, and website maintenance for small businesses throughout Durham, Raleigh, Chapel Hill, the greater Triangle area, and beyond.</p>
+                    <h4><span style="font-size: clamp(2rem, 2.5vw, 6rem);">Let's grow together</span></h4>
+                    <p>Based in Durham, NC, I provide professional WordPress development, website design, graphic design, and website maintenance for small businesses throughout Durham, Raleigh, Chapel Hill, the greater Triangle area, and beyond                                                                                                                               .</p>
 
                     <p>With extensive experience in full-stack WordPress development and graphic design, I help businesses build, improve, and maintain websites that look great, perform reliably, and support their business goals.</p>
 
