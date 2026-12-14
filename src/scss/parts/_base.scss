@@ -27,6 +27,16 @@ p {
 .wp-block-button a {
   background-color: rgb(63, 145, 150) !important;
 }
+.wp-block-button.color-background {
+  a {
+    background: linear-gradient(200deg, #3f9196, #886d96);
+    border: solid 2px #fff !important;
+    color: #fff;
+    &:hover {
+      background: linear-gradient(200deg, #3f9196, #886d96) !important;
+    }
+  }
+}
 .button,
 .wp-block-button a {
   padding: 1rem 2rem !important;

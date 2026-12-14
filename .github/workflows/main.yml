@@ -1,0 +1,20 @@
+name: Deploy to WP Engine
+on:
+  push:
+    branches:
+      - v2
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: GitHub Action Deploy to WP Engine
+        uses: wpengine/github-action-wpe-site-deploy@v3
+        with:
+          # Deploy vars
+          WPE_SSHG_KEY_PRIVATE: ${{ secrets.WPENGINE_SSH_KEY }}
+          WPE_ENV: ${{ vars.WPENGINE_PATH }}
+          # Deploy Options
+          SRC_PATH: "wp-content/"
+          REMOTE_PATH: "wp-content"
+          CACHE_CLEAR: true
