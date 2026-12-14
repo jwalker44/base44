@@ -14,6 +14,6 @@ jobs:
           WPE_SSHG_KEY_PRIVATE: ${{ secrets.WPENGINE_SSH_KEY }}
           WPE_ENV: ${{ vars.WPENGINE_PATH }}
 
-          SRC_PATH: "wp-content/"
-          REMOTE_PATH: "wp-content"
+          SRC_PATH: "./"
+          REMOTE_PATH: "wp-content/themes/base44"
           CACHE_CLEAR: true
