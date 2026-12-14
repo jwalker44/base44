@@ -24,6 +24,11 @@ html {
 p {
   font-weight: 400;
 }
+.hide-on-small {
+  @media (max-width: 768px) {
+    display: none !important;
+  }
+}
 .wp-block-button a {
   background-color: rgb(63, 145, 150) !important;
 }
