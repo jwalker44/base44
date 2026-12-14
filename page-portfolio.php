@@ -188,7 +188,7 @@ get_header();
                 <li style="font-size:0.8rem;">Video editing and motion graphics</li>
             </ul>
             <?php
-                $shortcode = '[wpforms id="87" title="false"]';
+                $shortcode = '[wpforms id="24" title="false"]';
                 echo do_shortcode( $shortcode );        
             ?>
         </form>
