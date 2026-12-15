@@ -962,6 +962,12 @@ ul.is-style-boxes li::before {
   text-align: left;
 }
 
+div.wpforms-container-full {
+  padding-bottom: 30px;
+  max-width: 1000px;
+  background-color: var(--wp--preset--color--warm-cream);
+}
+
 #post-hero .logo-container {
   width: 100%;
   text-align: center;
