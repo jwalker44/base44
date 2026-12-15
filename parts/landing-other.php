@@ -24,7 +24,7 @@
                         <h3 class="text-center" style="color: #F3E6C3; font-weight:600;">Website Design<br />& Development</h3>
                         <p style="font-size: 0.9rem;">From a new website to a complete redesign, we build fast, modern, mobile-friendly websites tailored to your business. We handle everything from design and development to functionality and performance optimization.</p>
                         <p class="text-center" style="margin-bottom:0;">
-                            <a href="/website-design.php" class="button" style="color: #F3E6C3;">Get Started</a>
+                            <a href="/website-development.php" class="button" style="color: #F3E6C3;">Get Started</a>
                         </p>
                     </div>
                 </div>
