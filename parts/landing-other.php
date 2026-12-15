@@ -53,7 +53,7 @@
                         <h3 class="text-center" style="color: #F3E6C3; font-weight:600;">AI &<br />Business Tools</h3>
                         <p style="font-size: 0.9rem;">Put technology to work for your business. We help identify and implement practical AI tools, content solutions, and automations that save time, streamline tasks, and improve your online presence.</p>
                         <p class="text-center" style="margin-bottom:0;">
-                            <a href="/ai" class="button" style="color: #F3E6C3;">Get Started</a>
+                            <a href="/ai-business-tools" class="button" style="color: #F3E6C3;">Get Started</a>
                         </p>
                     </div>                    
                 </div>
