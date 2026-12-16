@@ -733,6 +733,14 @@ h2 {
   width: 100%;
 }
 
+body :not(#page-hero) > .wpforms-submit {
+  margin-top: 2rem !important;
+}
+
+.full-form .g-recaptcha {
+  justify-content: start !important;
+}
+
 #page-hero {
   min-height: 75vh;
   color: #fff;
