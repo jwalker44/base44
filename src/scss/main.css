@@ -962,7 +962,7 @@ ul.is-style-boxes li::before {
   text-align: left;
 }
 
-div.wpforms-container-full {
+.wpforms-confirmation-container-full {
   padding-bottom: 30px;
   max-width: 1000px;
   background-color: var(--wp--preset--color--warm-cream);
