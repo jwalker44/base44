@@ -973,7 +973,8 @@ ul.is-style-boxes li::before {
 .wpforms-confirmation-container-full {
   padding-bottom: 30px !important;
   max-width: 1000px !important;
-  background-color: var(--wp--preset--color--warm-cream) !important;
+  background-color: #fff !important;
+  border: 1px solid var(--wp--preset--color--bright-teal);
   text-align: center !important;
 }
 
