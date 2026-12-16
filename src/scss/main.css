@@ -969,6 +969,11 @@ ul.is-style-boxes li::before {
   text-align: center;
 }
 
+.wpforms-field_recaptcha-error {
+  text-align: center;
+  color: var(--wp--preset--color--warm-cream);
+}
+
 .g-recaptcha {
   display: flex !important;
   justify-content: center !important;
