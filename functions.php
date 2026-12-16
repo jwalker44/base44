@@ -39,3 +39,7 @@ function base44_register_list_block_styles() {
 	);
 }
 add_action( 'init', 'base44_register_list_block_styles' );
+
+
+// title tag in header
+add_theme_support('title-tag');
