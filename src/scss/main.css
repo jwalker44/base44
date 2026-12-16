@@ -963,10 +963,10 @@ ul.is-style-boxes li::before {
 }
 
 .wpforms-confirmation-container-full {
-  padding-bottom: 30px;
-  max-width: 1000px;
-  background-color: var(--wp--preset--color--warm-cream);
-  text-align: center;
+  padding-bottom: 30px !important;
+  max-width: 1000px !important;
+  background-color: var(--wp--preset--color--warm-cream) !important;
+  text-align: center !important;
 }
 
 #wpforms-field_recaptcha-error {
