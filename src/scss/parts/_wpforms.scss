@@ -19,3 +19,21 @@
     text-align: left;
   }
 }
+
+.wpforms-confirmation-container-full {
+  padding-bottom: 30px !important;
+  max-width: 1000px !important;
+  background-color: #fff !important;
+  border: 1px solid var(--wp--preset--color--bright-teal);
+  text-align: center !important;
+}
+
+#wpforms-field_recaptcha-error {
+  text-align: center !important;
+  color: var(--wp--preset--color--warm-cream) !important;
+}
+
+.g-recaptcha {
+  display: flex !important;
+  justify-content: center !important;
+}

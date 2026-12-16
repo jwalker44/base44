@@ -76,7 +76,7 @@
                 </div>
                 <div class="col-12 col-md-3">
                     <h2 class="text-center"><span style="font-size: 3rem; color:#F3E6C3;font-weight: 800; ">$125.00</span><span style="font-size: 1rem;">/month</span></h3>
-                    <a href="/hosting-full" class="button"  style="width:100%; background-color: #886d96; text-align:center; color: #fff;">Get Started</a>
+                    <a href="/hosting-plus" class="button"  style="width:100%; background-color: #886d96; text-align:center; color: #fff;">Get Started</a>
                 </div>
 
                 </div>

@@ -24,7 +24,7 @@
                 <div class="logo-building-footer"><img src="<?php echo get_stylesheet_directory_uri(); ?>/img/logo/hosting-01.svg" /></div>
             </div>
             <div class="cta-footer">
-                <a href="#" class="button">Get Started Now!</a>
+                <a href="/general-inquiry" class="button">Get Started Now!</a>
             </div>
         </div>
     </div>
