@@ -27,9 +27,9 @@
   text-align: center;
 }
 
-.wpforms-field_recaptcha-error {
-  text-align: center;
-  color: var(--wp--preset--color--warm-cream);
+#wpforms-field_recaptcha-error {
+  text-align: center !important;
+  color: var(--wp--preset--color--warm-cream) !important;
 }
 
 .g-recaptcha {
