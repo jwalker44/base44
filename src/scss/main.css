@@ -969,6 +969,11 @@ div.wpforms-container-full {
   text-align: center;
 }
 
+.g-recaptcha {
+  display: flex !important;
+  justify-content: center !important;
+}
+
 #post-hero .logo-container {
   width: 100%;
   text-align: center;
