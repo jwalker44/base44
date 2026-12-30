@@ -948,6 +948,10 @@ ul.is-style-boxes li::before {
   margin-right: 10px;
 }
 
+.wp-block-image.is-style-round img {
+  border-radius: 50%;
+}
+
 .wpforms-field-container,
 .wpforms-submit-container {
   max-width: 800px !important;

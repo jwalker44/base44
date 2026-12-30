@@ -17,7 +17,7 @@ get_header();
             </div>
         </div>
         <div id="cover-image">
-            <img src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-down.svg" />
+            <img style="max-width:100%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-down.svg" />
         </div>
     </div>
 
