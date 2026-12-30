@@ -10,6 +10,9 @@
 /** Enqueue Scripts & Styles */
 require_once get_template_directory() . '/inc/enqueue.php';
 
+/** Block Styles */
+require_once get_template_directory() . '/inc/blocks.php';
+
 /** Post Types & Classes */
 //require_once get_template_directory() . '/inc/post-types-and-classes.php';  
 
