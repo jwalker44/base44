@@ -772,7 +772,7 @@ body :not(#page-hero) > .wpforms-submit {
   margin-top: 1rem;
 }
 #page-hero #page-text h1 {
-  font-size: clamp(4rem, 3vw, 10rem);
+  font-size: clamp(2.5rem, 4vw, 5rem);
   font-weight: 800;
   text-transform: uppercase;
   z-index: 999;
@@ -905,6 +905,11 @@ textarea {
   opacity: 0;
 }
 
+@media (max-width: 781px) {
+  .small-img {
+    width: 50% !important;
+  }
+}
 #durham {
   color: #fff;
 }

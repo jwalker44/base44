@@ -5,7 +5,7 @@
  *  @package Base44
  */
 
-get_header();
+get_header('nonav');
 ?>
 
 <div id="portfolio">
