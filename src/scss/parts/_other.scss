@@ -52,6 +52,9 @@
 }
 
 @media (max-width: 781px) {
+  figure {
+    margin-bottom: 0 !important;
+  }
   .small-img {
     width: 50% !important;
   }
