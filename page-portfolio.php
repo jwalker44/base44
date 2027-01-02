@@ -17,7 +17,7 @@ get_header();
             </div>
         </div>
         <div id="cover-image">
-            <img style="max-width:100%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-down.svg" />
+            <img style="max-width:100%; width:100%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-down-01.svg" />
         </div>
     </div>
 
@@ -62,7 +62,27 @@ get_header();
     </div>
 
 
-    <div id="sample-5-container">
+    <div id="sample-8-container">
+        <div id="sample-8">
+            <div class="sample-text">
+                <div class="sample-arrow">
+                    <div class="sample-arrow-cover" style="background-color: #151f28;"></div>
+                    <img class="sample-arrow-image" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-right-7.svg" />
+                </div>
+                <h4 class="sample-header">N.C. Division of Aviation</h4>
+                <h2 class="sample-header">Aviation Career Education Program</h2>
+            </div>
+            <div class="sample-image no-shadow alt-rotate">
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-1.webp" />
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-2.webp" />
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-3.webp" />
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-4.webp" />
+            </div>
+        </div>
+    </div>
+
+
+    <!-- <div id="sample-5-container">
         <div id="sample-5">
             <div class="sample-text">
                 <div class="sample-arrow">
@@ -72,14 +92,14 @@ get_header();
                 <h2 class="sample-header">Logo</h2>
             </div>
             <div class="sample-image no-shadow alt-rotate">
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-1.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-2.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-3.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-4.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-5.webp" />
+                <img style="max-width:90%;" src="<?php //echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-1.webp" />
+                <img style="max-width:90%;" src="<?php //echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-2.webp" />
+                <img style="max-width:90%;" src="<?php //echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-3.webp" />
+                <img style="max-width:90%;" src="<?php //echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-4.webp" />
+                <img style="max-width:90%;" src="<?php //echo get_stylesheet_directory_uri(); ?>/img/portfolio/logos-5.webp" />
             </div>
         </div>
-    </div>
+    </div> -->
 
 
     <div id="sample-3-container">
@@ -122,11 +142,33 @@ get_header();
     </div>
 
 
+    <div id="sample-7-container">
+        <div id="sample-7">
+            <div class="sample-text">
+                <div class="sample-arrow">
+                    <div class="sample-arrow-cover" style="background-color: #151F28;"></div>
+                    <img class="sample-arrow-image" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-right-6.svg" />
+                </div>
+                <h4 class="sample-header">AeroX</h4>
+                <h2 class="sample-header">Annual Report</h2>
+            </div>
+            <div class="sample-image no-shadow alt-rotate">
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/aerox-1.webp" />
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/aerox-2.webp" />
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/aerox-3.webp" />
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/aerox-4.webp" />
+                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/aerox-5.webp" />
+            </div>
+        </div>
+    </div>
+
+
+
     <div id="sample-6-container">
         <div id="sample-6">
             <div class="sample-text">
                 <div class="sample-arrow">
-                    <div class="sample-arrow-cover" style="background-color: #151F28;"></div>
+                    <div class="sample-arrow-cover" style="background-color: #65717A;"></div>
                     <img class="sample-arrow-image" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-right-5.svg" />
                 </div>
                 <h4 class="sample-header">British Taxi</h4>
@@ -140,43 +182,6 @@ get_header();
         </div>
     </div>
 
-
-    <div id="sample-7-container">
-        <div id="sample-7">
-            <div class="sample-text">
-                <div class="sample-arrow">
-                    <div class="sample-arrow-cover" style="background-color: #65717A;"></div>
-                    <img class="sample-arrow-image" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-right-6.svg" />
-                </div>
-                <h4 class="sample-header">AeroX</h4>
-                <h2 class="sample-header">Annual Report</h2>
-            </div>
-            <div class="sample-image no-shadow alt-rotate">
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/aerox-1.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/aerox-2.webp" />
-            </div>
-        </div>
-    </div>
-
-
-    <div id="sample-8-container">
-        <div id="sample-8">
-            <div class="sample-text">
-                <div class="sample-arrow">
-                    <div class="sample-arrow-cover" style="background-color: #151f28;"></div>
-                    <img class="sample-arrow-image" src="<?php echo get_stylesheet_directory_uri(); ?>/img/arrow-right-7.svg" />
-                </div>
-                <h4 class="sample-header">N.C. Division of Aviation</h4>
-                <h2 class="sample-header">Aviation Career Education Program</h2>
-            </div>
-            <div class="sample-image no-shadow alt-rotate">
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-1.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-2.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-3.webp" />
-                <img style="max-width:90%;" src="<?php echo get_stylesheet_directory_uri(); ?>/img/portfolio/ncdot-4.webp" />
-            </div>
-        </div>
-    </div>
 
     <div id="form-container">
         <div id="form">

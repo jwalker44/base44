@@ -133,7 +133,7 @@
 #portfolio .sample-arrow img {
   position: absolute;
   width: 60%;
-  height: auto;
+  height: 100%;
   top: 0;
   left: 0;
 }
@@ -239,7 +239,7 @@
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
-  background-color: #151f28;
+  background-color: #65717a;
   height: 100vh;
 }
 @media (max-width: 767px) {
@@ -253,7 +253,7 @@
   display: flex;
   flex-direction: row;
   justify-content: flex-end;
-  background-color: #65717a;
+  background-color: #151f28;
   height: 100vh;
 }
 @media (max-width: 767px) {
